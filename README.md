@@ -6,51 +6,17 @@ A virtual guestbook - learn the complete GitHub pull-request workflow.
 What is this?
 -------------
 
-I created this repo as a way to help people learn how to contribute to
-open-source software on GitHub!  If you are new to GitHub or OSS then You can
-use this repo as a starting point to make your first ever contribution or first
-ever pull-request.  If you are already comfortable with that, or even consider
-yourself a veteran, you are welcome just the same!
-
-Every user can create their own text file in the [`contributors`](/contributors)
-directory in this repo.
-
-For example:
-
-```
-./contributors/your-github-username.txt
-```
-
-The file contains one line:
-
-```text
-Your-GitHub-Username was here 🎉
-```
-
-The filename itself must be lowercase but the casing in the file is up to you.
-The final character may be any emoji (or unicode char) you'd like.
+Ever since I was [unlawfully rejected](https://github.com/bahamas10/guestbook/pull/191) from contributing to @bahamas10's guestbook, I have decided to maintain my own fork here. If you are new to GitHub or OSS then you *cannot* use this repo as a starting point to make your first ever contribution or first ever pull-request. All pull requests and contributions will be promptly closed.
 
 Contributing
 ------------
 
-Ready to add your name? See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-Want to learn with a video instead? Check out the full guide to contributing
-here:
-
-<a href="https://youtu.be/J7ei0LvZv-Q"><img
-alt="How to Make Your First Pull Request (Complete Guide)"
-src="https://i.ytimg.com/vi/J7ei0LvZv-Q/maxresdefault.jpg"
-/></a>
+It's forbidden.
 
 Testing
 -------
 
-Run the following to check source code style and contributors validate.
-
-```
-make check test
-```
+We don't do it.
 
 License
 -------
